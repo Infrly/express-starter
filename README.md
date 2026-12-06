@@ -2,9 +2,11 @@
 
 A minimal [Express](https://expressjs.com/) app with a health check and an optional PostgreSQL connection. It deploys on [Infrly](https://getinfrly.com/?utm_source=github&utm_medium=listing&utm_campaign=template_express_starter) the first time, with no Dockerfile and no configuration.
 
+[![Deploy to Infrly](https://getinfrly.com/deploy-button.svg)](https://app.getinfrly.com/deploy?repo=https://github.com/Infrly/express-starter)
+
 ## Deploy on Infrly
 
-**Quickest:** sign in at [app.getinfrly.com](https://app.getinfrly.com) and choose **Deploy a template → Express**. Infrly creates the project and service and deploys this repository. Infrly is free during its public beta.
+**Quickest:** click **Deploy to Infrly** above, sign in with GitHub and press **Deploy**. Or choose **Deploy a template** on the Infrly dashboard. Infrly is free during its public beta.
 
 **From your own copy:** click **Use this template** on GitHub to copy the repository into your account, then in Infrly choose **New service → Web Service** and pick your copy. Infrly fills in these settings for you:
 
